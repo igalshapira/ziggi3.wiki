@@ -35,6 +35,7 @@ For searching courses online you need to change in ``app/config.js`` the value o
 
 
     npm install
+
     npm start
 
 * Open http://localhost:5000/ in your browser. You should see Ziggi main page.
